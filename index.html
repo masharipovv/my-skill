@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<title>Developer Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" id="cursor">
+
+<!-- NAVBAR -->
+<nav>
+  <ul>
+    <li><a href="#home" data-lang-uz="Bosh sahifa" data-lang-ru="Главная" data-lang-en="Home" data-lang-ja="ホーム">Home</a></li>
+    <li><a href="#about" data-lang-uz="Men haqimda" data-lang-ru="Обо мне" data-lang-en="About Me" data-lang-ja="私について">About Me</a></li>
+    <li><a href="#skills" data-lang-uz="Ko‘nikmalar" data-lang-ru="Навыки" data-lang-en="Skills" data-lang-ja="スキル">Skills</a></li>
+    <li><a href="#contact" data-lang-uz="Aloqa" data-lang-ru="Контакты" data-lang-en="Contact" data-lang-ja="連絡先">Contact</a></li>
+  </ul>
+
+  <!-- LANGUAGE SELECTOR -->
+  <div id="lang-select">
+    <select id="lang">
+      <option value="uz">O‘zbek</option>
+      <option value="ru">Русский</option>
+      <option value="en" selected>English</option>
+      <option value="ja">日本語</option>
+    </select>
+  </div>
+</nav>
+
+<header id="home">
+  <div class="terminal">
+    <p>> loading developer profile...</p>
+    <p class="typing"></p>
+  </div>
+</header>
+
+<section id="about">
+  <h2 data-lang-uz="Men haqimda" data-lang-ru="Обо мне" data-lang-en="About Me" data-lang-ja="私について">About Me</h2>
+  <p data-lang-uz="Salom! Mening ismim Aziz. Men oddiy dizaynlarni jonli va interaktiv raqamli tajribaga aylantiruvchi Frontend dasturchiman. Mening asosiy qurollarim — JavaScript ning kuchi va CSS ning cheksiz imkoniyatlari. Men nafaqat kod yozaman, balki foydalanuvchi bilan &quot;muloqot qiladigan&quot; interfeyslar yaratishga harakat qilaman. Har bir pikselning o‘z o‘rni borligiga va har bir animatsiya foydalanuvchi tajribasini boyitishiga ishonaman. Agar sizga shunchaki sayt emas, balki o‘ziga xos kreativ yechim kerak bo‘lsa — men shu yerdaman!"
+     data-lang-ru="Привет! Меня зовут Азиз. Я фронтенд-разработчик, превращающий простые дизайны в живой и интерактивный цифровой опыт. Мои основные инструменты — мощь JavaScript и безграничные возможности CSS. Я не просто пишу код, я создаю интерфейсы, которые &quot;взаимодействуют&quot; с пользователем. Каждому пикселю есть свое место, и каждая анимация улучшает пользовательский опыт. Если вам нужен не просто сайт, а уникальное креативное решение — я здесь!"
+     data-lang-en="Hello! My name is Aziz. I am a Frontend developer who transforms simple designs into lively and interactive digital experiences. My main tools are the power of JavaScript and the endless possibilities of CSS. I don't just write code; I strive to create interfaces that &quot;interact&quot; with the user. I believe every pixel has its place and every animation enriches the user experience. If you need not just a website, but a unique creative solution — I'm here!"
+     data-lang-ja="こんにちは！私の名前はアジズです。私はシンプルなデザインを生き生きとしたインタラクティブなデジタル体験に変えるフロントエンド開発者です。私の主なツールは、JavaScriptの力とCSSの無限の可能性です。私はただコードを書くのではなく、ユーザーと&quot;対話する&quot;インターフェースを作ることを目指しています。すべてのピクセルには意味があり、すべてのアニメーションはユーザー体験を豊かにします。もし単なるウェブサイトではなく、独自のクリエイティブなソリューションが必要なら — 私がここにいます！">
+    Hello! My name is Aziz. I am a Frontend developer who transforms simple designs into lively and interactive digital experiences...
+  </p>
+</section>
+
+<main id="skills">
+  <div class="skills">
+    <div class="skill">
+      <h3>HTML</h3>
+      <div class="bar"><div class="progress html"></div></div>
+    </div>
+    <div class="skill">
+      <h3>CSS</h3>
+      <div class="bar"><div class="progress css"></div></div>
+    </div>
+    <div class="skill">
+      <h3>JavaScript</h3>
+      <div class="bar"><div class="progress js"></div></div>
+    </div>
+  </div>
+</main>
+
+<footer id="contact">
+  <p data-lang-uz="© 2026 Dasturchi | Azizbek Masharipov | Telegram: @aziz_r3"
+     data-lang-ru="© 2026 Разработчик | Азизбек Машарипов | Telegram: @aziz_r3"
+     data-lang-en="© 2026 Developer | Azizbek Masharipov | Telegram: @aziz_r3"
+     data-lang-ja="© 2026 開発者 | アジズベック・マシャリポフ | Telegram: @aziz_r3">
+    © 2026 Developer | Azizbek Masharipov | Telegram: @aziz_r3
+  </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
